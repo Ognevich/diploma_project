@@ -1,0 +1,7 @@
+{
+    "type": "message", 
+    "username": "system",
+    "text": "Hello Wolrd",
+    "counter": 0,
+    "public_key": "key"
+}

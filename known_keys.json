@@ -1,0 +1,10 @@
+{
+  "u2": {
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAELowDeJbTY1d5IXzLSMvGkY7dEFst\ncjeVdn2zDQ+/q+P84bP6abT69/leR6hBFdq4GE71fU6et74ROLFn8cnQPw==\n-----END PUBLIC KEY-----\n",
+    "verified": true
+  },
+  "\u04331": {
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEDTjvRplfU8VYOKzY+eE0AQUFHTkx\n97ouRgGjVDQ4IMWb7Jqicw6otEWI9rekQOc+6y/VD4E3R9Ef5fTOH0N8lQ==\n-----END PUBLIC KEY-----\n",
+    "verified": true
+  }
+}

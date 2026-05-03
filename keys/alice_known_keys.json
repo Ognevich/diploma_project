@@ -1,0 +1,6 @@
+{
+  "bob": {
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEHJbsVxP7s1jCwL0ddMboHrT5cYg3\nmwrAQzhOB1O7iNNQUuSbx1Gr+yrm1Lqjo8A4cALtCexu7ciKbOHjQ3RMYg==\n-----END PUBLIC KEY-----\n",
+    "verified": true
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "alice": {
+    "public_key": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEVdSR81c7iUNEOGH1t24JbA05slLC\nxPzSSEVWQ+Qk1iNJczU9Jfp/ul2UZ6wj2RUmGoLdDq2ge5JSJo/WMFkvmg==\n-----END PUBLIC KEY-----\n",
+    "verified": true
+  }
+}
